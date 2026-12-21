@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "glorious-masks:pale_steel_block"
+  },
+  "result": {
+    "id": "glorious-masks:chiseled_pale_steel_block",
+    "count": 16
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "item.glorious-masks.tog_mask": "Ciemność",
+
+  "item.glorious-masks.pale_helmet": "Pale Steel Helmet",
+  "item.glorious-masks.pale_chestplate": "Pale Steel Chestplate",
+  "item.glorious-masks.pale_leggings": "Pale Steel Leggings",
+  "item.glorious-masks.pale_boots": "Pale Steel Boots",
+
+  "item.glorious-masks.golden_pan": "Golden War-Pan",
+  "tooltip.glorious-masks.golden_pan": "§8A pan? For cooking? No, a pan, for breaking teeth.",
+
+  "item.glorious-masks.bone_saber": "Pale Bone Alloy Saber",
+  "tooltip.glorious-masks.bone_saber": "§8Made from the blueprints that were publicized by the Third Vanguard...",
+
+  "item.glorious-masks.bone_knife": "Bone Alloy Knife",
+  "tooltip.glorious-masks.bone_knife": "§8I wonder,",
+  "tooltip.glorious-masks.bone_knife.parry": "§8have you ever heard of a \"§9§ofeedbacker§r§8\"?",
+
+  "item.glorious-masks.absolvement": "Absolvement",
+  "tooltip.glorious-masks.absolvement": "§8boiled clean of everything it ever owed...",
+
+  "item.glorious-masks.ciemnosc": "The Blade of a Thousand Souls",
+  "tooltip.glorious-masks.ciemsword": "§8Despite everything, its one true name is not lost to time.§r",
+  "tooltip.glorious-masks.kuthain": "§6\"Kuthain.\"§r",
+
+  "item.glorious-masks.pale_steel_coin": "Pale Steel Coin",
+  "tooltip.glorious-masks.pale_steel_coin": "§8Throw it, §6§lULTRAKILL§r§8 it.",
+
+  "item.glorious-masks.echo_dust": "Echo Dust",
+  "item.glorious-masks.unstable_pale_steel_ingot": "Unstable Pale Steel Ingot",
+  "item.glorious-masks.unstable_pale_steel_nugget": "Unstable Pale Steel Nugget",
+  "item.glorious-masks.gilded_ingot": "Gilded Ingot",
+  "item.glorious-masks.bone_alloy_ingot": "Bone Alloy Ingot",
+  "item.glorious-masks.pale_steel": "Pale Steel Ingot",
+
+  "item.glorious-masks.null": "Error: NULL",
+
+  "block.glorious-masks.pale_steel_block": "Block Of Pale Steel",
+  "block.glorious-masks.pale_steel_tiles": "Pale Steel Tiles",
+  "block.glorious-masks.chiseled_pale_steel_block": "Chiseled Pale Steel Block",
+  "block.glorious-masks.crimped_chiseled_pale_steel_block": "Crimped Chiseled Pale Steel Block",
+
+  "item.glorious-masks.pale_upgrade_template": "§6Pale Steel Smithing Template",
+  "upgrade.minecraft.pale_upgrade": "Pale Steel Upgrade",
+  "item.minecraft.smithing_template.pale_upgrade.additions_slot_description": "Add Pale Steel Ingot/Bone Alloy",
+  "item.minecraft.smithing_template.pale_upgrade.base_slot_description": "Add Netherite Sword",
+  "item.minecraft.smithing_template.pale_upgrade.applies_to": "Netherite Sword",
+  "item.minecraft.smithing_template.pale_upgrade.ingredients": "Pale Steel Ingot/Bone Alloy",
+
+  "enchantment.glorious-masks.home_run": "Home Run",
+  "enchantment.glorious-masks.home_run.desc": "the further the target has fallen, the harder you hit them, and the further they go flying.",
+  "enchantment.glorious-masks.reverb": "Reverb",
+  "enchantment.glorious-masks.reverb.desc": "The pan no longer slams, it echoes... but what that means? who knows.",
+  "enchantment.glorious-masks.chef": "Chef",
+  "enchantment.glorious-masks.chef.desc": "When paired with an elytra, it becomes both a pan for cooking and a pan for breaking teeth at high speeds.",
+  "enchantment.glorious-masks.skull_breaker": "Skull Breaker",
+  "enchantment.glorious-masks.skull_breaker.desc": "Want to do more damage? Just hit them even harder!",
+  "enchantment.glorious-masks.thrill": "Thrill",
+  "enchantment.glorious-masks.thrill.desc": "You crave the thrill of battle, and become more dangerous the longer you hold someone in a combo.",
+  "enchantment.glorious-masks.lockout": "Lockout",
+  "enchantment.glorious-masks.lockout.desc": "Seize the joints of those who you attack, preventing them from jumping.",
+  "enchantment.glorious-masks.stunt_double": "Stunt Double",
+  "enchantment.glorious-masks.stunt_double.desc": "There are no second chances. No second lives.",
+
+  "glorious-masks.subtitles.item.pan.hit": "Pan hit",
+  "glorious-masks.subtitles.item.pan.superslam": "Pan superslam",
+
+  "death.attack.pan": "%1$s was served their eggs and bakey by %2$s.",
+  "death.attack.pan.player": "%1$s was served their eggs and bakey by %2$s.",
+  "death.attack.pan.item": "%1$s was served their eggs and bakey by %2$s using %3$s.",
+
+  "effect.glorious-masks.actor": "Actor",
+  "effect.glorious-masks.actor.desc": "Anyone watching you fight feels the pain you do.",
+  "effect.glorious-masks.off_script": "Off-Script",
+  "effect.glorious-masks.off_script.desc": "You are completely hidden from view.",
+  "effect.glorious-masks.clot": "Clot",
+  "effect.glorious-masks.clot.desc": "You can't heal from saturation.",
+  "effect.glorious-masks.lockout": "Lockout",
+  "effect.glorious-masks.lockout.desc": "You cannot jump.",
+  "effect.glorious-masks.null_effect": "Effect: NULL",
+  "effect.glorious-masks.null_effect.desc": "",
+  "effect.glorious-masks.stunt_double": "Stunt Double",
+  "effect.glorious-masks.stunt_double.desc": "Totems of Undying cannot save you.",
+
+  "trim_pattern.glorious-masks:null": "NULL Armor Trim",
+  "trim_material.glorious-masks.null": "NULL Material",
+  "trim_material.glorious-masks.pale_steel": "Pale Steel Material",
+
+  "item.glorious-masks.cheers_music_disc": "§dMusic Disc",
+  "item.glorious-masks.cheers_music_disc.desc": "ENA Dream BBQ - Backstage",
+
+  "itemgroup.shards": "Masks N Glory..?"
+}

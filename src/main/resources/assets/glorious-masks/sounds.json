@@ -1,0 +1,41 @@
+{
+  "item.pan.hit": {
+    "sounds": [
+      "glorious-masks:item/pan_hit_1",
+      "glorious-masks:item/pan_hit_2",
+      "glorious-masks:item/pan_hit_3"
+    ],
+    "subtitle": "glorious-masks.subtitles.item.pan.hit"
+  },
+  "item.pan.superslam": {
+    "sounds": [
+      "glorious-masks:item/pan_superslam"
+    ],
+    "subtitle": "glorious-masks.subtitles.item.pan.superslam"
+  },
+  "item.rusted.hit": {
+    "sounds": [
+      "glorious-masks:item/rusted_hit_3",
+      "glorious-masks:item/rusted_hit_2"
+    ],
+    "subtitle": "glorious-masks.subtitles.item.rusted.hit"
+  },
+  "item.bone.hit": {
+    "sounds": [
+      "glorious-masks:item/bone_hit_1",
+      "glorious-masks:item/bone_hit_2",
+      "glorious-masks:item/bone_hit_3",
+      "glorious-masks:item/bone_hit_4"
+    ],
+    "subtitle": "glorious-masks.subtitles.item.bone.hit"
+  },
+  "music.cheers": {
+    "sounds": [
+      {
+        "name": "glorious-masks:music/cheers",
+        "stream": true,
+        "attenuation_distance": 32
+      }
+    ]
+  }
+}

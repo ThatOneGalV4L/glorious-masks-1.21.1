@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "minecraft:gold_nugget"
+  },
+  "base": {
+    "item": "glorious-masks:pale_steel"
+  },
+  "result": {
+    "id": "glorious-masks:pale_steel_coin",
+    "count": 4
+  },
+  "template": {
+    "item": "glorious-masks:pale_upgrade_smithing_template"
+  }
+}

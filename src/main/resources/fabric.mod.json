@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "glorious-masks",
+	"version": "${version}",
+	"name": "Glorious Masks",
+	"description": "A partial port of Masks N Glory by Val, originally made by VainnGlory/EgoTheHusk\n'EGO created Masks N Glory. I do not take any credit for any assets in the mod or the mod itself, all credit goes to him.",
+	"authors": [
+		"VainnGlory",
+		"___EG0___",
+		"Val"
+	],
+	"mixins": [
+		"GloriousMasks.mixins.json"
+	],
+	"license": "ARR",
+	"icon": "assets/glorious-masks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.val.gloriousmasks.GloriousMasks"
+		],
+		"client": [
+			"net.val.gloriousmasks.GloriousMasksClient"
+		],
+
+		"fabric-datagen": [
+			"net.val.gloriousmasks.GloriousMasksDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

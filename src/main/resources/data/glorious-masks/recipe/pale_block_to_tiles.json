@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "glorious-masks:pale_steel_block"
+  },
+  "result": {
+    "id": "glorious-masks:pale_steel_tiles",
+    "count": 16
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "B": {
+      "item": "bone_meal"
+    },
+    "C": {
+      "item": "cobblestone"
+    }
+  },
+  "pattern": [
+    "BC",
+    "CB"
+  ],
+  "result": {
+    "id": "calcite"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#S#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "glorious-masks:null"
+    },
+    "S": {
+      "item": "minecraft:music_disc_11"
+    }
+  },
+  "result": {
+    "id": "glorious-masks:cheers_music_disc",
+    "count": 1
+  }
+}

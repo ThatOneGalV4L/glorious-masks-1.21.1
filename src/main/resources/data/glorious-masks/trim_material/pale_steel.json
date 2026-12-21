@@ -1,0 +1,9 @@
+{
+  "asset_name": "pale_steel",
+  "description": {
+    "translate": "trim_material.glorious-masks.pale_steel",
+    "color": "#FFCD98"
+  },
+  "ingredient": "glorious-masks:pale_steel",
+  "item_model_index": 0.02
+}

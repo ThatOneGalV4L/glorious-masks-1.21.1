@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "package": "net.val.gloriousmasks.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ArmorFeatureRendererMixin",
+    "HeldItemFeatureRendererMixin",
+    "ItemRendererAccessor",
+    "ItemRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "mixins": [
+    "AbsorptionBypassMixin",
+    "BowParryMixin",
+    "CanConsumeMixin",
+    "ClotPlayerMixin",
+    "CoinRicochetMixin",
+    "CraftingScreenHandlerMixin",
+    "EffectMixin",
+    "LivingEntityMixin",
+    "NuggetMixin",
+    "PlayerEntityMixin",
+    "StuntDoubleMixin"
+  ]
+}

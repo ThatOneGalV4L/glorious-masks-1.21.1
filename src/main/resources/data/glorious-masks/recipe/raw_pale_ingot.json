@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "minecraft:gunpowder"
+  },
+  "base": {
+    "item": "glorious-masks:gilded_ingot"
+  },
+  "result": {
+    "id": "glorious-masks:unstable_pale_steel_ingot"
+  },
+  "template": {
+    "item": "minecraft:blaze_powder"
+  }
+}

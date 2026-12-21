@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "glorious-masks:chiseled_pale_steel_block"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "id": "glorious-masks:crimped_chiseled_pale_steel_block",
+    "count": 1
+  }
+}

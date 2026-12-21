@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "glorious-masks:unstable_pale_steel_ingot"
+    }
+  ],
+  "result": {
+    "id": "glorious-masks:unstable_pale_steel_nugget",
+    "count": 4
+  }
+}

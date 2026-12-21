@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "glorious-masks:pale_steel"
+  },
+  "base": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "glorious-masks:bone_alloy_ingot"
+  },
+  "template": {
+    "item": "minecraft:bone"
+  }
+}

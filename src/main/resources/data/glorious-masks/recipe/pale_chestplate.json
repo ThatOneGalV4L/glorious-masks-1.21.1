@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "glorious-masks:pale_steel"
+  },
+  "base": {
+    "item": "minecraft:chainmail_chestplate"
+  },
+  "result": {
+    "id": "glorious-masks:pale_chestplate"
+  },
+  "template": {
+    "item": "glorious-masks:pale_upgrade_smithing_template"
+  }
+}

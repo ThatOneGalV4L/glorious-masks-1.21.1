@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "glorious-masks:echo_dust"
+  },
+  "base": {
+    "item": "glorious-masks:unstable_pale_steel_ingot"
+  },
+  "result": {
+    "id": "glorious-masks:pale_steel"
+  },
+  "template": {
+    "item": "minecraft:blaze_powder"
+  }
+}

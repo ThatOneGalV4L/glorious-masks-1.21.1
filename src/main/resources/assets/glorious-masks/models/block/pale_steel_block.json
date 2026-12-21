@@ -1,0 +1,6 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "glorious-masks:block/pale_steel_block"
+  }
+}

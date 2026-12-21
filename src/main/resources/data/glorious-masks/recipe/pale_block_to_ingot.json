@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+ "ingredients": [
+   {
+      "item": "glorious-masks:pale_steel_block"
+    }
+  ],
+  "result": {
+    "id": "glorious-masks:pale_steel",
+    "count": 4
+  }
+}
