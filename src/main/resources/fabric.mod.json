@@ -12,7 +12,7 @@
 	"mixins": [
 		"GloriousMasks.mixins.json"
 	],
-	"license": "ARR",
+	"license": "MIT",
 	"icon": "assets/glorious-masks/icon.png",
 	"environment": "*",
 	"entrypoints": {

@@ -14,7 +14,6 @@ import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.val.gloriousmasks.effect.ModEffects;
 import net.val.gloriousmasks.enchantments.ModEnchantments;
-import net.val.gloriousmasks.item.ModItems;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -40,31 +39,25 @@ public class Lockout {
             if (!(world instanceof ServerWorld serverWorld)) {
                 return ActionResult.PASS;
             }
-
             ItemStack weapon = player.getMainHandStack();
             RegistryEntry<Enchantment> lockout = serverWorld.getRegistryManager()
                     .get(RegistryKeys.ENCHANTMENT)
                     .getEntry(ModEnchantments.LOCKOUT)
                     .orElse(null);
-
-            if (lockout == null || EnchantmentHelper.getLevel(lockout, weapon) <= 0) {
+            float cooldown = player.getAttackCooldownProgress(0.0f);
+            if (lockout == null || EnchantmentHelper.getLevel(lockout, weapon) <= 0 || cooldown <= 0.85f) {
                 return ActionResult.PASS;
             }
             UUID id = player.getUuid();
             long now = System.currentTimeMillis();
-
             Long lastHit = lastHitTime.get(id);
-
             if (lastHit != null && (now - lastHit) > HIT_TIMEOUT_MS) {
                 hitCount.put(id, 0);
             }
-
             int count = getHitCount(id) + 1;
             lastHitTime.put(id, now);
-
             if (count >= HITS_REQUIRED) {
                 hitCount.put(id, 0);
-
                 target.addStatusEffect(new StatusEffectInstance(
                         ModEffects.LOCKOUT,
                         EFFECT_DURATION,

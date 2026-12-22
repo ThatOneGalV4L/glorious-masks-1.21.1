@@ -64,6 +64,9 @@
 
   "glorious-masks.subtitles.item.pan.hit": "Pan hit",
   "glorious-masks.subtitles.item.pan.superslam": "Pan superslam",
+  "glorious-masks.subtitles.item.rusted.hit": "Sword slashes",
+  "glorious-masks.subtitles.item.bone.hit": "Knife stabs",
+
 
   "death.attack.pan": "%1$s was served their eggs and bakey by %2$s.",
   "death.attack.pan.player": "%1$s was served their eggs and bakey by %2$s.",

@@ -21,7 +21,6 @@ public class ModDamageTypes {
     public static DamageSource pan(LivingEntity attacker, LivingEntity target) {
         return target.getDamageSources().create(PAN_DAMAGE, attacker, attacker);
     }
-
     public static DamageSource rusted(LivingEntity attacker, LivingEntity target) {
         return target.getDamageSources().create(RUSTED_DAMAGE, attacker, attacker);
     }

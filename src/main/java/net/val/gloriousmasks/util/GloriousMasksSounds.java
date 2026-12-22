@@ -23,12 +23,9 @@ public interface GloriousMasksSounds {
 
     RegistryKey<JukeboxSong> CHEERS_KEY =
             RegistryKey.of(RegistryKeys.JUKEBOX_SONG, Identifier.of(GloriousMasks.MOD_ID, "cheers"));
-
-
     static void initialize() {
         SOUND_EVENTS.keySet().forEach(soundEvent -> Registry.register(Registries.SOUND_EVENT, SOUND_EVENTS.get(soundEvent), soundEvent));
     }
-
     private static SoundEvent createSoundEvent(String path) {
         SoundEvent soundEvent = SoundEvent.of(Identifier.of(GloriousMasks.MOD_ID, path));
         SOUND_EVENTS.put(soundEvent, Identifier.of(GloriousMasks.MOD_ID, path));

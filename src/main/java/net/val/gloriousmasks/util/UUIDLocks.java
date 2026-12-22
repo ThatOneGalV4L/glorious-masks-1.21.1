@@ -15,6 +15,7 @@ public class UUIDLocks {
 
     private static final Map<Item, UUID> LOCKED_ITEMS = Map.of(
             ModItems.GOLDEN_PAN, PAN_CRAFTABLE_UUID,
+            ModItems.NULL, PAN_CRAFTABLE_UUID,
             ModItems.ABSOLVEMENT, ABSOLVEMENT_CRAFTABLE_UUID,
             ModItems.TOG_MASK, CIEM_CRAFTABLE_UUID,
             ModItems.CIEMSWORD, CIEM_CRAFTABLE_UUID

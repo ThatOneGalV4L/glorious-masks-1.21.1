@@ -6,7 +6,8 @@
     "ArmorFeatureRendererMixin",
     "HeldItemFeatureRendererMixin",
     "ItemRendererAccessor",
-    "ItemRendererMixin"
+    "ItemRendererMixin",
+    "TwoHandedWeaponPoseMixin"
   ],
   "injectors": {
     "defaultRequire": 1

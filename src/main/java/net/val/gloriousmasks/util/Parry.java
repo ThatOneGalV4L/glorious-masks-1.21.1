@@ -32,10 +32,10 @@ public class Parry {
     private static final int ParrySucceedCooldown = 10;
     private static final Map<UUID, Long> parryCooldowns = new HashMap<>();
 
-    private static boolean isOnCooldown(PlayerEntity player, World world) {
-        Long cooldownEnd = parryCooldowns.get(player.getUuid());
-        return cooldownEnd != null && world.getTime() < cooldownEnd;
-    }
+//    private static boolean isOnCooldown(PlayerEntity player, World world) {
+//        Long cooldownEnd = parryCooldowns.get(player.getUuid());
+//        return cooldownEnd != null && world.getTime() < cooldownEnd;
+//    }
 
     private static void setCooldown(PlayerEntity player, World world, int ticks) {
         parryCooldowns.put(player.getUuid(), world.getTime() + ticks);
@@ -46,7 +46,7 @@ public class Parry {
     }
 
     public static boolean tryParry(PlayerEntity player, World world) {
-        if (isOnCooldown(player, world)) return false;
+//        if (isOnCooldown(player, world)) return false;
 
         UUID id = player.getUuid();
         ParryData data = pendingParries.remove(id);
@@ -72,7 +72,7 @@ public class Parry {
     }
 
     public static boolean tryProjectileParry(PlayerEntity player, World world) {
-        if (isOnCooldown(player, world)) return false;
+//        if (isOnCooldown(player, world)) return false;
 
         Vec3d lookVec = player.getRotationVec(1.0f);
         Vec3d eyePos = player.getEyePos();

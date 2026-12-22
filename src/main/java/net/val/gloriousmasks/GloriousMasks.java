@@ -130,7 +130,6 @@ public class GloriousMasks implements ModInitializer {
                                 ActorManager.offScriptActive.add(id);
                                 ActorManager.actorSneakTicks.remove(id);
                                 ActorManager.offScriptCooldowns.put(id, 600);
-
                                 if (!player.hasStatusEffect(StatusEffects.INVISIBILITY)) {
                                     player.addStatusEffect(new StatusEffectInstance(
                                             StatusEffects.INVISIBILITY,
@@ -142,7 +141,6 @@ public class GloriousMasks implements ModInitializer {
                                     ));
                                     ActorManager.offScriptAddedInvis.add(id);
                                 }
-
                                 player.addStatusEffect(new StatusEffectInstance(
                                         ModEffects.OFF_SCRIPT,
                                         100,
@@ -151,7 +149,6 @@ public class GloriousMasks implements ModInitializer {
                                         false,
                                         true
                                 ));
-
                                 StatusEffectInstance flagEffect = player.getStatusEffect(ModEffects.OFF_SCRIPT);
                                 if (flagEffect != null) {
                                     EntityStatusEffectS2CPacket flagPacket = new EntityStatusEffectS2CPacket(player.getId(), flagEffect, false);
@@ -191,7 +188,7 @@ public class GloriousMasks implements ModInitializer {
                 }
             }
             for (ServerPlayerEntity player : allPlayers) {
-                boolean has = player.hasStatusEffect(ModEffects.STUNT_DOUBLE); // RegistryEntry<StatusEffect>
+                boolean has = player.hasStatusEffect(ModEffects.STUNT_DOUBLE);
                 boolean should = shouldHaveEffect.contains(player.getUuid());
                 if (should && !has) {
                     player.addStatusEffect(new StatusEffectInstance(
@@ -207,7 +204,6 @@ public class GloriousMasks implements ModInitializer {
                 }
             }
         });
-
         UseBlockCallback.EVENT.register((player, world, hand, hitResult) -> {
             ItemStack stack = player.getStackInHand(hand);
             if (stack.isOf(Items.AMETHYST_SHARD)) {

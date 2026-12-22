@@ -14,9 +14,9 @@ public class GloriousMasksClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
 
-
         EntityRendererRegistry.register(ModEntityTypes.PALE_STEEL_COIN_ENTITY_TYPE, PaleSteelCoinRenderer::new);
         ParticleFactoryRegistry.getInstance().register(ModParticles.NULL_EFFECT, NullEffectParticle.Factory::new);
+
         NullParticles.register();
         MemoryOverlay.register();
 
