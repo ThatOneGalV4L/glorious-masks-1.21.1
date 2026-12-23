@@ -1,0 +1,8 @@
+{
+  "item": "glorious-masks:absolvement",
+  "scale": [1.66, 1.66, 1.7],
+  "rotation": [0.0, 0.0, 85.0],
+  "translation": [0.0, 0.0, 0.0],
+  "mode": "FIXED",
+  "sway": 0.5
+}
