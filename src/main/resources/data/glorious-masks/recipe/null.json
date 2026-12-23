@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " Y ",
+    " Z ",
+    " X "
+  ],
+  "key": {
+    "X": {
+      "item": "glorious-masks:unstable_pale_steel_ingot"
+    },
+    "Y": {
+      "item": "glorious-masks:pale_steel"
+    },
+    "Z": {
+      "item": "minecraft:chest"
+    }
+  },
+  "result": {
+    "id": "glorious-masks:null"
+  }
+}

@@ -4,11 +4,14 @@ import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.entity.event.v1.EntitySleepEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.event.player.UseBlockCallback;
+import net.fabricmc.fabric.api.item.v1.EnchantmentEvents;
 import net.fabricmc.fabric.api.networking.v1.PlayerLookup;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
+import net.fabricmc.fabric.api.util.TriState;
 import net.minecraft.block.BlockState;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnchantmentHelper;
+import net.minecraft.enchantment.Enchantments;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
@@ -20,6 +23,7 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.util.ActionResult;
+import net.minecraft.util.Identifier;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Vec3d;
 import net.val.gloriousmasks.block.ModBlocks;
@@ -29,6 +33,7 @@ import net.val.gloriousmasks.entity.ModEntities;
 import net.val.gloriousmasks.entity.custom.ModEntityTypes;
 import net.val.gloriousmasks.item.ModItemGroups;
 import net.val.gloriousmasks.item.ModItems;
+import net.val.gloriousmasks.item.custom.CiemSwordItem;
 import net.val.gloriousmasks.item.custom.GoldenPanItem;
 import net.val.gloriousmasks.particle.ModParticles;
 import net.val.gloriousmasks.util.*;
@@ -68,6 +73,18 @@ public class GloriousMasks implements ModInitializer {
             ActorManager.sympathyInProgress.remove(id);
             ActorManager.offScriptAddedInvis.remove(id);
         });
+
+        EnchantmentEvents.ALLOW_ENCHANTING.register(
+                (enchantment, target, context) -> {
+                    if ((target.isOf(ModItems.CIEMSWORD)
+                            || target.isOf(ModItems.ABSOLVEMENT))
+                            && enchantment.matchesId(Identifier.ofVanilla("knockback"))) {
+                        return TriState.FALSE;
+                    }
+
+                    return TriState.DEFAULT;
+                }
+        );
 
         ServerTickEvents.END_SERVER_TICK.register(NullManager::tick);
 
@@ -129,7 +146,7 @@ public class GloriousMasks implements ModInitializer {
                             if (sneakTicks >= 40) {
                                 ActorManager.offScriptActive.add(id);
                                 ActorManager.actorSneakTicks.remove(id);
-                                ActorManager.offScriptCooldowns.put(id, 600);
+                                ActorManager.offScriptCooldowns.put(id, 1200);
                                 if (!player.hasStatusEffect(StatusEffects.INVISIBILITY)) {
                                     player.addStatusEffect(new StatusEffectInstance(
                                             StatusEffects.INVISIBILITY,

@@ -44,7 +44,7 @@ public abstract class TwoHandedWeaponPoseMixin<T extends LivingEntity> {
             return;
         }
 
-        boolean CiemSword = entity.getMainHandStack().isOf(ModItems.CIEMSWORD);
+        boolean CiemSword = entity.getMainHandStack().isOf(ModItems.CIEMSWORD) || entity.getMainHandStack().isOf(ModItems.CIEMSHEATHED);
         boolean EmptyOffhand = entity.getOffHandStack().isEmpty();
 
         if (!CiemSword || !EmptyOffhand) {

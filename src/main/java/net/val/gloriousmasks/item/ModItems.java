@@ -44,8 +44,13 @@ public class ModItems {
             new GoldenPanItem(ModToolMaterials.RUSTED,0, -1.8f, new Item.Settings().maxCount(1).fireproof(), ModRarities.GOLDEN));
     public static final Item BONE_KNIFE = registerItem("bone_knife",
             new BoneKnifeItem(ModToolMaterials.RUSTED,1, -1.2f, new Item.Settings().maxCount(1).fireproof(), ModRarities.BONE));
+
     public static final Item CIEMSWORD = registerItem("ciemnosc",
             new CiemSwordItem(ModToolMaterials.RUSTED,3, -2.2f, new Item.Settings().maxCount(1).fireproof(), ModRarities.GOLDEN));
+    public static final Item CIEMSHEATHED = registerItem("ciemnosc_sheathed",
+            new CiemSheathedItem(ModToolMaterials.RUSTED,3, -2.2f, new Item.Settings().maxCount(1).fireproof(), ModRarities.GOLDEN));
+    public static final Item CIEMSHEATHE = registerItem("sheathe",
+            new CiemSheatheItem(ModToolMaterials.RUSTED,3, -2.2f, new Item.Settings().maxCount(1).fireproof(), ModRarities.GOLDEN));
 
 
     public static final Item PALE_STEEL_COIN = registerItem("pale_steel_coin",

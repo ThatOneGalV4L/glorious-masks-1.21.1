@@ -28,31 +28,16 @@ public class Parry {
     private static final Map<UUID, Long> panParryWindows = new HashMap<>();
     private static final Map<UUID, Long> panParryCooldowns = new HashMap<>();
 
-    private static final int ParryCooldown = 20;
-    private static final int ParrySucceedCooldown = 10;
-    private static final Map<UUID, Long> parryCooldowns = new HashMap<>();
-
-//    private static boolean isOnCooldown(PlayerEntity player, World world) {
-//        Long cooldownEnd = parryCooldowns.get(player.getUuid());
-//        return cooldownEnd != null && world.getTime() < cooldownEnd;
-//    }
-
-    private static void setCooldown(PlayerEntity player, World world, int ticks) {
-        parryCooldowns.put(player.getUuid(), world.getTime() + ticks);
-    }
 
     public static void registerArrow(UUID playerId, PersistentProjectileEntity arrow, long fireTime) {
         pendingParries.put(playerId, new ParryData(arrow, fireTime));
     }
 
     public static boolean tryParry(PlayerEntity player, World world) {
-//        if (isOnCooldown(player, world)) return false;
-
         UUID id = player.getUuid();
         ParryData data = pendingParries.remove(id);
 
         if (data == null || world.getTime() - data.fireTime > PARRY_WINDOW_TICKS || data.arrow.isRemoved()) {
-            setCooldown(player, world, ParryCooldown);
             return false;
         }
 
@@ -63,7 +48,6 @@ public class Parry {
         data.arrow.velocityModified = true;
 
         playParryEffects(player, world);
-        setCooldown(player, world, ParrySucceedCooldown);
         return true;
     }
 
@@ -72,8 +56,6 @@ public class Parry {
     }
 
     public static boolean tryProjectileParry(PlayerEntity player, World world) {
-//        if (isOnCooldown(player, world)) return false;
-
         Vec3d lookVec = player.getRotationVec(1.0f);
         Vec3d eyePos = player.getEyePos();
 
@@ -85,11 +67,6 @@ public class Parry {
                         && e.getVelocity().lengthSquared() > 0.01
         );
 
-        if (nearby.isEmpty()) {
-            setCooldown(player, world, ParryCooldown);
-            return false;
-        }
-
         ProjectileEntity closest = nearby.stream()
                 .filter(e -> {
                     Vec3d toE = e.getPos().subtract(eyePos);
@@ -99,10 +76,8 @@ public class Parry {
                 .orElse(null);
 
         if (closest == null) {
-            setCooldown(player, world, ParryCooldown);
             return false;
         }
-
         Entity originalOwner = closest.getOwner();
         double boostedSpeed = closest.getVelocity().length() * SPEED_MULTIPLIER;
 
@@ -132,7 +107,6 @@ public class Parry {
         }
 
         playParryEffects(player, world);
-        setCooldown(player, world, ParrySucceedCooldown);
         return true;
     }
 

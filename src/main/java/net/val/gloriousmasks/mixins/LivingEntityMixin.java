@@ -73,7 +73,7 @@ public abstract class LivingEntityMixin extends Entity {
             float maxActorDamage = Math.min(amount * 0.08f, 19.0f);
             nearby.damage(world.getDamageSources().generic(), maxActorDamage);
             watcherCount++;
-            if (watcherCount >= 4) break;
+            if (watcherCount >= 5) break;
         }
         ActorManager.sympathyInProgress.remove(player.getUuid());
     }

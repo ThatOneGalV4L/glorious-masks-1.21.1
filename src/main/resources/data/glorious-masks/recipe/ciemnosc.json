@@ -8,7 +8,7 @@
   ],
   "key": {
     "I": {
-      "item": "minecraft:iron_ingot"
+      "item": "minecraft:netherite_ingot"
     },
     "L": {
       "item": "minecraft:leather"
@@ -24,7 +24,7 @@
     }
   },
   "result": {
-    "id": "glorious-masks:ciemnosc",
+    "id": "glorious-masks:ciemnosc_sheathed",
     "count": 1
   }
 }

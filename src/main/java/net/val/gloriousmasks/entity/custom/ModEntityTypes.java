@@ -24,6 +24,6 @@ public class ModEntityTypes {
     public static void registerEntityTypes() {}
 
     public static void registerModEntities() {
-        GloriousMasks.LOGGER.info("Registering Entities for " + GloriousMasks.MOD_ID);
+        GloriousMasks.LOGGER.info("Registering ModEntityTypes for " + GloriousMasks.MOD_ID);
     }
 }

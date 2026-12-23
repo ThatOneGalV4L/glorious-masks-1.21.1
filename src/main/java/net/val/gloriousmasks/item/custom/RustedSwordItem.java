@@ -80,15 +80,12 @@ public class RustedSwordItem extends SwordItem implements CustomHitSoundItem, Mo
     @Override
     public Text getName(ItemStack stack) {
         Text baseName = super.getName(stack);
-
         if (hasEnchantmentKey(stack, ModEnchantments.THRILL)) {
             return baseName.copy().styled(style -> style.withColor(0x7A94AC));
         }
-
         if (hasEnchantmentKey(stack, ModEnchantments.LOCKOUT)) {
             return baseName.copy().styled(style -> style.withColor(0xFFB090));
         }
-
         return baseName.copy().setStyle(Style.EMPTY.withColor(rarity.color));
     }
 

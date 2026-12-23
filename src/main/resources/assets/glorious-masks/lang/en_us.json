@@ -23,6 +23,11 @@
   "tooltip.glorious-masks.ciemsword": "§8Despite everything, its one true name is not lost to time.§r",
   "tooltip.glorious-masks.kuthain": "§6\"Kuthain.\"§r",
 
+  "item.glorious-masks.sheathe": "Kuthain's Sheathe",
+  "tooltip.glorious-masks.sheathe": "§8One of the few things that can contain it...",
+
+  "item.glorious-masks.ciemnosc_sheathed": "The Blade of a Thousand Souls",
+
   "item.glorious-masks.pale_steel_coin": "Pale Steel Coin",
   "tooltip.glorious-masks.pale_steel_coin": "§8Throw it, §6§lULTRAKILL§r§8 it.",
 

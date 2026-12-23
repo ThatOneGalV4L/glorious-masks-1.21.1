@@ -439,12 +439,12 @@
 	"display": {
 		"thirdperson_righthand": {
 			"rotation": [46.75, 90, 0],
-			"translation": [0.5, 10.25, 2.25],
+			"translation": [0, 10.25, 2.25],
 			"scale": [1.66, 1.66, 1.27]
 		},
 		"thirdperson_lefthand": {
 			"rotation": [135.25, 90, 0],
-			"translation": [-0.5, -16, 2],
+			"translation": [0, -16, 2],
 			"scale": [1.66, 1.66, 1.5]
 		},
 		"firstperson_righthand": {

@@ -34,7 +34,11 @@ public class ModItemGroups {
                         entries.add(ModItems.RUSTED_SWORD);
                         entries.add(ModItems.ABSOLVEMENT);
                         entries.add(ModItems.GOLDEN_PAN);
+
                         entries.add(ModItems.CIEMSWORD);
+                        entries.add(ModItems.CIEMSHEATHED);
+                        entries.add(ModItems.CIEMSHEATHE);
+
 
                         entries.add(ModItems.PALE_TEMPLATE);
 

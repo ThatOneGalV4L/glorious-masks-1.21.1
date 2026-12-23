@@ -12,6 +12,7 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.ToolMaterial;
 import net.minecraft.item.tooltip.TooltipType;
 import net.minecraft.sound.SoundCategory;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.text.Style;
 import net.minecraft.text.Text;
 import net.minecraft.util.ActionResult;
@@ -76,6 +77,26 @@ public class AbsolvementItem extends RustedSwordItem {
             playerTarget.addStatusEffect(
                     new StatusEffectInstance(ModEffects.CLOT, CLOT_DURATION_TICKS, 0),
                     user
+            );
+            world.playSound(
+                    null,
+                    playerTarget.getX(),
+                    playerTarget.getY(),
+                    playerTarget.getZ(),
+                    SoundEvents.ITEM_BOOK_PAGE_TURN,
+                    SoundCategory.PLAYERS,
+                    1.0F,
+                    (float) (0.7F + user.getRandom().nextGaussian() / 10f)
+            );
+            world.playSound(
+                    null,
+                    playerTarget.getX(),
+                    playerTarget.getY(),
+                    playerTarget.getZ(),
+                    SoundEvents.ENTITY_PLAYER_HURT_SWEET_BERRY_BUSH,
+                    SoundCategory.PLAYERS,
+                    0.6F,
+                    (float) (0.8F + user.getRandom().nextGaussian() / 10f)
             );
             user.getItemCooldownManager().set(this, COOLDOWN_TICKS);
         }

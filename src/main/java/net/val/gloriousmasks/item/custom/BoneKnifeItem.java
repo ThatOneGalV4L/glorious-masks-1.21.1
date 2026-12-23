@@ -17,6 +17,7 @@ import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.sound.SoundCategory;
 import net.minecraft.text.Style;
 import net.minecraft.text.Text;
+import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.TypedActionResult;
@@ -32,6 +33,9 @@ public class BoneKnifeItem extends SwordItem implements CustomHitSoundItem {
 
     private final float attackDamage;
     private final ModRarities rarity;
+    private static final int COOLDOWN_PARRIED_TICKS = 10;
+    private static final int COOLDOWN_MISSED_TICKS = 20;
+
 
     public BoneKnifeItem(
             ToolMaterial toolMaterial,
@@ -103,15 +107,15 @@ public class BoneKnifeItem extends SwordItem implements CustomHitSoundItem {
         if (hand != Hand.MAIN_HAND) {
             return TypedActionResult.pass(user.getStackInHand(hand));
         }
-
-        if (!world.isClient) {
-            Parry.activatePanParryWindow(user.getUuid(), world.getTime());
-
-            if (Parry.tryProjectileParry(user, world)) {
-                user.swingHand(hand);
-            }
+        if (user.getItemCooldownManager().isCoolingDown(this)) {
+            return TypedActionResult.fail(user.getStackInHand(hand));
         }
-
+        if (Parry.tryProjectileParry(user, world)) {
+            user.swingHand(hand);
+            user.getItemCooldownManager().set(this, COOLDOWN_PARRIED_TICKS);
+        } else {
+            user.getItemCooldownManager().set(this, COOLDOWN_MISSED_TICKS);
+        }
         return TypedActionResult.pass(user.getStackInHand(hand));
     }
 
