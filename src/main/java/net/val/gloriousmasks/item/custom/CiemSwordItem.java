@@ -1,7 +1,5 @@
 package net.val.gloriousmasks.item.custom;
 
-import java.util.List;
-
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
@@ -19,6 +17,8 @@ import net.val.gloriousmasks.enchantments.ModEnchantments;
 import net.val.gloriousmasks.item.ModItems;
 import net.val.gloriousmasks.util.GloriousMasksSounds;
 import net.val.gloriousmasks.util.ModRarities;
+
+import java.util.List;
 
 import static net.val.gloriousmasks.item.custom.GoldenPanItem.hasEnchantmentKey;
 

@@ -3,10 +3,9 @@ package net.val.gloriousmasks.util;
 import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
-import net.minecraft.util.math.random.Random;
-import net.minecraft.world.World;
-import net.val.gloriousmasks.effect.ModEffects;
 import net.minecraft.client.render.RenderTickCounter;
+import net.minecraft.util.math.random.Random;
+import net.val.gloriousmasks.effect.ModEffects;
 
 public class MemoryOverlay {
     private static final Random RNG = Random.create();

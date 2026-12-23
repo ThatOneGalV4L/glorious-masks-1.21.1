@@ -12,12 +12,7 @@ import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.math.Vec3d;
 import net.val.gloriousmasks.item.custom.GoldenPanItem;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
-import java.util.UUID;
+import java.util.*;
 
 public class Reverb {
     private static final Map<UUID, List<Echo>> echoes = new HashMap<>();
@@ -39,7 +34,7 @@ public class Reverb {
     }
 
     public static void mark(ServerPlayerEntity player, LivingEntity target, float damage, float fall) {
-        int endTick = player.getServer().getTicks() + 300;
+        int endTick = Objects.requireNonNull(player.getServer()).getTicks() + 300;
         List<Echo> list = echoes.computeIfAbsent(player.getUuid(), id -> new ArrayList<>());
         Echo echo = null;
         for (Echo e : list) {

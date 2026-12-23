@@ -9,7 +9,6 @@ import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.server.world.ServerWorld;
-import net.minecraft.util.Hand;
 import net.minecraft.util.hit.BlockHitResult;
 import net.minecraft.util.hit.HitResult;
 import net.minecraft.util.math.Vec3d;
@@ -25,6 +24,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 import java.util.Map;
+import java.util.Objects;
 
 @Mixin(LivingEntity.class)
 public abstract class LivingEntityMixin extends Entity {
@@ -49,7 +49,7 @@ public abstract class LivingEntityMixin extends Entity {
         if (!player.hasStatusEffect(ModEffects.ACTOR)) return;
 
         ServerWorld world = player.getServerWorld();
-        ActorManager.lastDamageTicks.put(player.getUuid(), (long) player.getServer().getTicks());
+        ActorManager.lastDamageTicks.put(player.getUuid(), (long) Objects.requireNonNull(player.getServer()).getTicks());
 
         if (amount <= 4.0f) return;
         if (ActorManager.sympathyInProgress.contains(player.getUuid())) return;

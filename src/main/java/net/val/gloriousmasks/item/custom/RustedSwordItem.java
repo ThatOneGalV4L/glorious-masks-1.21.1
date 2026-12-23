@@ -19,13 +19,12 @@ import net.minecraft.registry.tag.BlockTags;
 import net.minecraft.sound.SoundCategory;
 import net.minecraft.text.Style;
 import net.minecraft.text.Text;
-import net.minecraft.util.Identifier;
-import net.minecraft.world.World;
 import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.World;
 import net.val.gloriousmasks.enchantments.ModEnchantments;
 import net.val.gloriousmasks.util.GloriousMasksSounds;
-import net.val.gloriousmasks.util.ModDeathSource;
 import net.val.gloriousmasks.util.ModDamageTypes;
+import net.val.gloriousmasks.util.ModDeathSource;
 import net.val.gloriousmasks.util.ModRarities;
 
 import java.util.List;

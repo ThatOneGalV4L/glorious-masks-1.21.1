@@ -5,8 +5,9 @@ import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 
-import static net.val.gloriousmasks.GloriousMasks.*;
-import static net.val.gloriousmasks.item.ModItems.*;
+import static net.val.gloriousmasks.GloriousMasks.LOGGER;
+import static net.val.gloriousmasks.GloriousMasks.MOD_ID;
+import static net.val.gloriousmasks.item.ModItems.PALE_TEMPLATE;
 
 public class RegisterGloriousMasksItems {
 

@@ -11,7 +11,6 @@ import net.fabricmc.fabric.api.util.TriState;
 import net.minecraft.block.BlockState;
 import net.minecraft.enchantment.Enchantment;
 import net.minecraft.enchantment.EnchantmentHelper;
-import net.minecraft.enchantment.Enchantments;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
@@ -33,7 +32,6 @@ import net.val.gloriousmasks.entity.ModEntities;
 import net.val.gloriousmasks.entity.custom.ModEntityTypes;
 import net.val.gloriousmasks.item.ModItemGroups;
 import net.val.gloriousmasks.item.ModItems;
-import net.val.gloriousmasks.item.custom.CiemSwordItem;
 import net.val.gloriousmasks.item.custom.GoldenPanItem;
 import net.val.gloriousmasks.particle.ModParticles;
 import net.val.gloriousmasks.util.*;
@@ -41,7 +39,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.util.*;
-import java.util.concurrent.locks.Lock;
 
 public class GloriousMasks implements ModInitializer {
     public static final String MOD_ID = "glorious-masks";

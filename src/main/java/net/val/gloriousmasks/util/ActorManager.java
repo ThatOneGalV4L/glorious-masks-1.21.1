@@ -1,7 +1,5 @@
 package net.val.gloriousmasks.util;
 
-import net.minecraft.item.ItemStack;
-
 import java.util.*;
 
 public class ActorManager {

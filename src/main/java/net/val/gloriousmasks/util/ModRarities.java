@@ -1,7 +1,5 @@
 package net.val.gloriousmasks.util;
 
-import net.minecraft.util.Formatting;
-
 import net.minecraft.text.TextColor;
 
 public enum ModRarities {

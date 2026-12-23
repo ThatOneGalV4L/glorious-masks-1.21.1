@@ -12,9 +12,7 @@ import net.minecraft.registry.entry.RegistryEntry;
 import net.minecraft.server.world.ServerWorld;
 import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
-import net.minecraft.world.World;
 import net.val.gloriousmasks.enchantments.ModEnchantments;
-import net.val.gloriousmasks.item.ModItems;
 
 import java.util.HashMap;
 import java.util.Map;
